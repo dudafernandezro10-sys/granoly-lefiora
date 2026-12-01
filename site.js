@@ -24,6 +24,7 @@ for (const button of choices) {
 const pour = document.querySelector('#pour-video');
 const pourScene = document.querySelector('.pour-scene');
 const videoToggle = document.querySelector('#video-toggle');
+const initialVideoLabel = videoToggle.textContent;
 let revealTimer;
 let hasPlayed = false;
 
@@ -42,7 +43,7 @@ pour.addEventListener('playing', () => {
   videoToggle.textContent = 'Pausar vídeo';
 });
 pour.addEventListener('pause', () => {
-  videoToggle.textContent = hasPlayed ? 'Continuar vídeo' : 'Ver a granola cair';
+  videoToggle.textContent = hasPlayed ? 'Continuar vídeo' : initialVideoLabel;
 });
 
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -143,4 +144,65 @@ if (kitPhoto && kitColors.length) {
   });
   const otherKit = new Image();
   otherKit.src = kitImages.creme;
+}
+
+// Não sobrepor o áudio do jingle ao filme da campanha.
+const campaignFilm = document.querySelector('#granoly-film');
+const campaignJingle = document.querySelector('#granoly-jingle');
+if (campaignFilm && campaignJingle) {
+  campaignFilm.addEventListener('play', () => campaignJingle.pause());
+  campaignJingle.addEventListener('play', () => campaignFilm.pause());
+}
+
+// Granoly Studio: waveform derived from the actual jingle and keyboard-accessible seek.
+if (campaignFilm && campaignJingle) {
+  const studio = document.querySelector('.studio-music');
+  const button = document.querySelector('#jingle-play');
+  const seek = document.querySelector('#jingle-seek');
+  const time = document.querySelector('#jingle-time');
+  const length = document.querySelector('#jingle-length');
+  const bars = [...document.querySelectorAll('.waveform-bars i')];
+  const fmt = value => Math.floor(value / 60) + ':' + String(Math.floor(value % 60)).padStart(2,'0');
+  const update = () => {
+    const duration = Number.isFinite(campaignJingle.duration) ? campaignJingle.duration : 46.324;
+    seek.max = duration;
+    seek.value = campaignJingle.currentTime;
+    const progress = campaignJingle.currentTime / duration;
+    bars.forEach((bar,i) => bar.classList.toggle('played', (i+.5)/bars.length <= progress));
+    time.textContent = fmt(campaignJingle.currentTime);
+    length.textContent = fmt(duration);
+    seek.setAttribute('aria-valuetext', fmt(campaignJingle.currentTime) + ' de ' + fmt(duration));
+  };
+  if (studio && button && seek) {
+    studio.classList.add('has-player');
+    button.addEventListener('click', async () => {
+      if (!campaignJingle.paused) campaignJingle.pause();
+      else {
+        try { await campaignJingle.play(); }
+        catch { studio.classList.remove('has-player'); }
+      }
+    });
+    seek.addEventListener('input', () => { campaignJingle.currentTime = Number(seek.value); update(); });
+    ['timeupdate','loadedmetadata','durationchange','seeked'].forEach(event=>campaignJingle.addEventListener(event,update));
+    const state = () => {
+      const playing = !campaignJingle.paused && !campaignJingle.ended;
+      studio.classList.toggle('is-playing',playing);
+      button.setAttribute('aria-pressed',String(playing));
+      button.setAttribute('aria-label',playing?'Pausar jingle':'Ouvir jingle');
+      const label = document.querySelector('#jingle-button-label');
+      if (label) label.textContent = playing ? 'Pausar jingle' : 'Ouvir jingle';
+      update();
+    };
+    ['play','pause','ended'].forEach(event=>campaignJingle.addEventListener(event,state));
+    update();
+  }
+  const filmStart = document.querySelector('#film-start');
+  if(filmStart) {
+    const playFilm = async () => {
+      filmStart.hidden = true;
+      try { await campaignFilm.play(); } catch { campaignFilm.controls = true; }
+    };
+    filmStart.addEventListener('click',playFilm);
+    campaignFilm.addEventListener('play',()=>filmStart.hidden=true);
+  }
 }
