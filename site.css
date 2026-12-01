@@ -156,14 +156,14 @@
   mix-blend-mode: screen;
 }
 .pack-cacau {
-  --pack-image: url("media/pouch-cacau.webp");
+  --pack-image: url("pouch-cacau.webp");
   --pack-x: 15%;
   --pack-tilt: 28deg;
   --pack-roll: -8deg;
   --pack-y: var(--float-left, 0px);
 }
 .pack-tradicional {
-  --pack-image: url("media/pouch-tradicional.webp");
+  --pack-image: url("pouch-tradicional.webp");
   --pack-x: 0%;
   --pack-tilt: 0deg;
   --pack-roll: 0deg;
@@ -172,7 +172,7 @@
   scale: 1.07;
 }
 .pack-salgada {
-  --pack-image: url("media/pouch-salgada.webp");
+  --pack-image: url("pouch-salgada.webp");
   --pack-x: -15%;
   --pack-tilt: -28deg;
   --pack-roll: 8deg;

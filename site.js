@@ -132,8 +132,8 @@ if (proteinFlip) proteinFlip.addEventListener('click', () => {
 const kitPhoto = document.querySelector('#kit-photo');
 const kitColors = [...document.querySelectorAll('[data-kit-color]')];
 const kitImages = {
-  verde: 'media/kit-granoly-verde.webp',
-  creme: 'media/kit-granoly-creme.webp',
+  verde: 'kit-granoly-verde.webp',
+  creme: 'kit-granoly-creme.webp',
 };
 if (kitPhoto && kitColors.length) {
   for (const btn of kitColors) btn.addEventListener('click', () => {

@@ -27,7 +27,7 @@
   function ensureModel(key){
     if(models.has(key))return Promise.resolve(models.get(key));
     if(pending.has(key))return pending.get(key);
-    const job=Promise.all(Array.from({length:SHEETS},(_,i)=>loadImage('media/rotation/'+key+'-'+i+'.webp?v=flavors39')))
+    const job=Promise.all(Array.from({length:SHEETS},(_,i)=>loadImage(''+key+'-'+i+'.webp?v=flavors39')))
       .then(images=>{
         pending.delete(key);
         models.set(key,images);
