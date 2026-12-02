@@ -9,6 +9,12 @@
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="editorial.css?v=pitch-direto">
 <script src="site.js?v=pitch-direto" defer></script>
+<style>
+  #fotografia .real-gallery img { aspect-ratio: 4 / 5; }
+  @media (min-width: 1100px) {
+    #fotografia .real-gallery { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  }
+</style>
 </head>
 <body>
 <a class="skip" href="#inicio">Pular para o conteúdo</a>
@@ -21,14 +27,28 @@
     <h1 id="intro-title">Granoly</h1>
     <p class="hero-slogan">Pura castanha, puro sabor, zero culpa.</p>
     <p class="hero-note">Conheça a Granoly, linha de granolas de castanhas e sementes da Lefiora, de Porto Velho.</p>
-    <a class="button" href="#problema">Conheça o projeto</a>
+    <a class="button" href="#apresentadores">Conheça o projeto</a>
+  </div>
+</section>
+<section id="apresentadores" class="team chapter" aria-labelledby="presenters-title">
+  <h2 id="presenters-title">Apresentação</h2>
+  <div class="team-grid">
+    <article class="team-card"><div class="team-portrait-frame"><img class="team-portrait" src="georgea-viana.webp" alt="" loading="lazy"></div><h3>Geórgea Viana</h3><p>Criação estratégica</p></article>
+    <article class="team-card"><div class="team-portrait-frame"><img class="team-portrait" src="sandro-nascimento.webp" alt="" loading="lazy"></div><h3>Sandro Nascimento</h3><p>Gestor do projeto e designer de produto</p></article>
   </div>
 </section>
 <section id="problema" class="split light chapter diagnosis" aria-labelledby="problem-title">
   <div>
     <p class="eyebrow">DIAGNÓSTICO E CENÁRIO ATUAL</p>
-    <h2 id="problem-title">Por que a granola vendia pouco?</h2>
+    <h2 id="problem-title">A granola da Lefiora</h2>
     <p>A embalagem pouco atrativa não informava ingredientes, tabela nutricional nem peso, dificultando a escolha do consumidor.</p>
+    <p class="diagnosis-insight"><strong>Público:</strong> pessoas que buscam uma alimentação saudável, com ou sem restrições alimentares.</p><small>Fonte: briefing da Lefiora e pesquisa de campo da equipe.</small>
+  </div>
+  <figure><img src="embalagem-antiga.webp" width="549" height="657" alt="Foto da embalagem antiga da granola Lefiora, registrada pelo grupo."><figcaption>Embalagem anterior · sem ingredientes, tabela nutricional e peso no rótulo.</figcaption></figure>
+</section>
+<section id="vendas" class="split light chapter diagnosis" aria-labelledby="sales-title">
+  <div>
+    <h2 id="sales-title">Por que a granola vendia pouco?</h2>
     <p><strong>18 unidades vendidas em três meses</strong> · média de 6 por mês, de junho a agosto de 2026.</p>
     <div class="sales-bars" aria-label="Vendas em unidades: junho 9, julho 3, agosto 6">
       <div><span>Junho</span><i style="--value:100%"></i><b>9</b></div>
@@ -36,9 +56,18 @@
       <div><span>Agosto</span><i style="--value:66.67%"></i><b>6</b></div>
     </div>
     <p class="diagnosis-insight"><strong>Marca pouco conhecida.</strong> 33 de 44 entrevistados não conheciam a Lefiora.</p>
-    <p class="diagnosis-insight"><strong>Público:</strong> pessoas que buscam uma alimentação saudável, com ou sem restrições alimentares.</p><small>Fonte: briefing da Lefiora e pesquisa de campo da equipe.</small>
   </div>
-  <figure><img src="embalagem-antiga.webp" width="549" height="657" alt="Foto da embalagem antiga da granola Lefiora, registrada pelo grupo."><figcaption>Embalagem anterior · sem ingredientes, tabela nutricional e peso no rótulo.</figcaption></figure>
+</section>
+<section id="pesquisa" class="study chapter evidence-study">
+  <p class="eyebrow">PESQUISA DE MERCADO · 44 PARTICIPANTES</p>
+  <h2>O que a pesquisa mostrou</h2>
+  <div class="evidence-grid">
+    <article><div class="evidence-number">75% <small>33 de 44</small></div><h3>Não conheciam a Lefiora</h3><div class="evidence-track"><i style="--value:75%"></i></div></article>
+    <article><div class="evidence-number">56,8% <small>25 de 44</small></div><h3>Gostariam de experimentar</h3><div class="evidence-track"><i style="--value:56.8%"></i></div></article>
+    <article><div class="evidence-number">60,5% <small>26 de 43</small></div><h3>Valorizaram o sabor</h3><div class="evidence-track"><i style="--value:60.5%"></i></div></article>
+    <article><div class="evidence-number">75% <small>33 de 44</small></div><h3>Indicaram supermercados</h3><div class="evidence-track"><i style="--value:75%"></i></div></article>
+  </div>
+  <small>Pesquisa exploratória da equipe: tendências, não vendas comprovadas.</small>
 </section>
 <section id="mercado" class="chapter light market-opportunity" aria-labelledby="market-title">
   <p class="eyebrow">TAMANHO DE MERCADO</p>
@@ -70,35 +99,6 @@
     <small>Fontes: ABIA e IBGE (dados de mercado); pesquisa de campo da equipe (preferência de canais).</small>
   </div>
 </section>
-<section id="pesquisa" class="study chapter evidence-study">
-  <p class="eyebrow">PESQUISA DE MERCADO · 44 PARTICIPANTES</p>
-  <h2>O que a pesquisa mostrou</h2>
-  <div class="evidence-grid">
-    <article><div class="evidence-number">75% <small>33 de 44</small></div><h3>Não conheciam a Lefiora</h3><div class="evidence-track"><i style="--value:75%"></i></div></article>
-    <article><div class="evidence-number">56,8% <small>25 de 44</small></div><h3>Gostariam de experimentar</h3><div class="evidence-track"><i style="--value:56.8%"></i></div></article>
-    <article><div class="evidence-number">60,5% <small>26 de 43</small></div><h3>Valorizaram o sabor</h3><div class="evidence-track"><i style="--value:60.5%"></i></div></article>
-    <article><div class="evidence-number">75% <small>33 de 44</small></div><h3>Indicaram supermercados</h3><div class="evidence-track"><i style="--value:75%"></i></div></article>
-  </div>
-  <small>Pesquisa exploratória da equipe: tendências, não vendas comprovadas.</small>
-</section>
-<section class="split light chapter research-ab" id="embalagem">
-  <div><p class="eyebrow">TESTE A/B · VALIDAÇÃO VISUAL</p><h2>8 de 11 escolheram a tigela</h2><div class="ab-bar" aria-label="Tigela: 72,7%; ingredientes: 27,3%"><span>72,7%</span><span>27,3%</span></div><div class="ab-labels"><span>Tigela · 8 pessoas</span><span>Ingredientes · 3</span></div><p>A tigela mostrou como consumir a granola e despertou mais interesse.</p><p class="secondary"><strong>Decisão:</strong> usar a tigela no novo rótulo.</p><small>Teste exploratório com 11 participantes · 22/11/2026.</small></div>
-  <figure><img src="teste.webp" alt="Protótipos da embalagem com tigela e com ingredientes, lado a lado." loading="lazy"></figure>
-</section>
-<section id="aceitacao" class="chapter acceptance light" aria-labelledby="acceptance-title">
-  <p class="eyebrow">PESQUISA DE CAMPO · ETAPA 2 · 6 ENTREVISTADOS</p>
-  <h2 id="acceptance-title">Aceitação dos sabores</h2>
-  <div class="acceptance-layout">
-    <article class="acceptance-highlight"><strong>4 de 6</strong><h3>Preferiram a salgada</h3><div class="acceptance-dots" aria-label="Quatro participantes preferiram a salgada; dois avaliaram positivamente o cacau"><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Inclui quem gostou dos dois sabores.</p></article>
-    <div class="acceptance-results">
-      <article><b>3</b><div><h3>Salgada</h3><p>Preferiram a salgada; a embalagem roxa atraiu menos.</p></div></article>
-      <article><b>2</b><div><h3>Cacau</h3><p>Um gostou da embalagem; outro, do sabor após provar.</p></div></article>
-      <article><b>1</b><div><h3>Ambos</h3><p>Gostou dos dois, mas preferiu a salgada.</p></div></article>
-    </div>
-  </div>
-  <p class="acceptance-insight">A embalagem chama atenção, mas o sabor também pesa na escolha.</p>
-  <small>Amostra exploratória, não representativa do mercado.</small>
-</section>
 <section id="processo" class="project-process chapter" aria-labelledby="process-title">
   <p class="eyebrow">PROCESSO DO PROJETO</p>
   <h2 id="process-title">Etapas do projeto</h2>
@@ -127,32 +127,9 @@
     <article><h3>Embalagem prática</h3><p>Fecho zip e dois tamanhos: 50 g e 200 g.</p></article>
   </div></div>
 </section>
-<section id="linha" class="line-showcase chapter" aria-labelledby="line-title">
-  <p class="eyebrow">A SOLUÇÃO</p>
-  <h2 id="line-title" data-rise><span class="rise-line">Conheça os três sabores</span></h2><p class="line-caption">Tradicional · Cacau · Salgada</p>
-  <div class="line-packs">
-    <figure class="floating-pack pack-cacau">
-      <img src="pouch-cacau.webp" width="520" height="800" alt="Granoly Cacau, 200 g" loading="lazy">
-    </figure>
-    <figure class="floating-pack pack-tradicional">
-      <img src="pouch-tradicional.webp" width="520" height="800" alt="Granoly Tradicional, 200 g" loading="lazy">
-    </figure>
-    <figure class="floating-pack pack-salgada">
-      <img src="pouch-salgada.webp" width="520" height="800" alt="Granoly Salgada, 200 g" loading="lazy">
-    </figure>
-  </div>
-</section>
-<section id="crocancia" class="pour-story chapter" aria-labelledby="pour-preview-title">
-  <div class="pour-scene">
-    <video id="pour-video" muted loop playsinline preload="none" poster="granola-video-capa.webp" aria-label="Filmagem ilustrativa de granola caindo na tigela">
-      <source src="granoly-queda-continua.mp4" type="video/mp4">
-    </video>
-    <img class="pour-cover" src="granola-video-capa.webp" width="1280" height="720" alt="Embalagem Granoly Tradicional em pé." loading="lazy">
-    <div class="pour-overlay">
-      <h2 id="pour-preview-title">Granola de perto</h2>
-      <button id="video-toggle" class="button" type="button" aria-controls="pour-video">Reproduzir vídeo</button>
-    </div>
-  </div>
+<section class="split light chapter research-ab" id="embalagem">
+  <div><p class="eyebrow">TESTE A/B · VALIDAÇÃO VISUAL</p><h2>8 de 11 escolheram a tigela</h2><div class="ab-bar" aria-label="Tigela: 72,7%; ingredientes: 27,3%"><span>72,7%</span><span>27,3%</span></div><div class="ab-labels"><span>Tigela · 8 pessoas</span><span>Ingredientes · 3</span></div><p>A tigela mostrou como consumir a granola e despertou mais interesse.</p><p class="secondary"><strong>Decisão:</strong> usar a tigela no novo rótulo.</p><small>Teste exploratório com 11 participantes · 22/11/2026.</small></div>
+  <figure><img src="teste.webp" alt="Protótipos da embalagem com tigela e com ingredientes, lado a lado." loading="lazy"></figure>
 </section>
 <section id="sabores" class="flavors chapter" data-flavor="tradicional">
 <div class="flavor-copy"><p class="eyebrow">LINHA GRANOLY</p><h2>Embalagens em 360°</h2><div class="choices" role="group" aria-label="Escolher sabor"><button type="button" data-key="tradicional" aria-pressed="true">Tradicional</button><button type="button" data-key="cacau" aria-pressed="false">Cacau</button><button type="button" data-key="salgada" aria-pressed="false">Salgada</button></div><p id="flavor-description" aria-live="polite">Com frutas, na tigela do café da manhã.</p></div>
@@ -176,8 +153,116 @@
 </figure>
 </section>
 <section class="split light chapter" id="formatos"><div><p class="eyebrow">EMBALAGEM</p><h2>50 g e 200 g</h2>
+<p>50 g para experimentar; 200 g para ter em casa.</p><p class="secondary">Novo rótulo com ingredientes, tabela nutricional e peso.</p></div><figure><img src="formatos-mockup.webp" width="1448" height="1086" alt="Imagem ilustrativa das embalagens Granoly Tradicional de 50 g e 200 g." loading="lazy"></figure></section>
+<section id="linha" class="line-showcase chapter" aria-labelledby="line-title">
+  <p class="eyebrow">A SOLUÇÃO</p>
+  <h2 id="line-title" data-rise><span class="rise-line">Conheça os três sabores</span></h2><p class="line-caption">Tradicional · Cacau · Salgada</p>
+  <div class="line-packs">
+    <figure class="floating-pack pack-cacau">
+      <img src="pouch-cacau.webp" width="520" height="800" alt="Granoly Cacau, 200 g" loading="lazy">
+    </figure>
+    <figure class="floating-pack pack-tradicional">
+      <img src="pouch-tradicional.webp" width="520" height="800" alt="Granoly Tradicional, 200 g" loading="lazy">
+    </figure>
+    <figure class="floating-pack pack-salgada">
+      <img src="pouch-salgada.webp" width="520" height="800" alt="Granoly Salgada, 200 g" loading="lazy">
+    </figure>
+  </div>
+</section>
+<section id="aceitacao" class="chapter acceptance light" aria-labelledby="acceptance-title">
+  <p class="eyebrow">PESQUISA DE CAMPO · ETAPA 2 · 6 ENTREVISTADOS</p>
+  <h2 id="acceptance-title">Aceitação dos sabores</h2>
+  <div class="acceptance-layout">
+    <article class="acceptance-highlight"><strong>4 de 6</strong><h3>Preferiram a salgada</h3><div class="acceptance-dots" aria-label="Quatro participantes preferiram a salgada; dois avaliaram positivamente o cacau"><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Inclui quem gostou dos dois sabores.</p></article>
+    <div class="acceptance-results">
+      <article><b>3</b><div><h3>Salgada</h3><p>Preferiram a salgada; a embalagem roxa atraiu menos.</p></div></article>
+      <article><b>2</b><div><h3>Cacau</h3><p>Um gostou da embalagem; outro, do sabor após provar.</p></div></article>
+      <article><b>1</b><div><h3>Ambos</h3><p>Gostou dos dois, mas preferiu a salgada.</p></div></article>
+    </div>
+  </div>
+  <p class="acceptance-insight">A embalagem chama atenção, mas o sabor também pesa na escolha.</p>
+  <small>Amostra exploratória, não representativa do mercado.</small>
+</section>
+<section id="lancamento" class="protein-launch chapter" aria-labelledby="launch-title">
+  <div class="launch-layout">
+    <header class="launch-copy">
+      <p class="eyebrow launch-kicker"><span></span> LANÇAMENTO NA CORRIDA</p>
+      <h2 id="launch-title">Granoly<br><em>Proteica.</em></h2>
+      <p class="launch-subtitle">Nova linha para o público fitness</p>
+      <p class="launch-description">Sabor tradicional com proteína de ervilha.</p>
+      <div class="launch-facts"><div><strong>24<span> g</span></strong><small>de proteína em 100 g*</small></div><div><strong>50 <span>e</span> 200<span> g</span></strong><small>dois formatos</small></div></div>
+    </header>
+    <figure class="launch-stage">
+      <div class="launch-products protein-pair"><div class="protein-pouch protein-small"><div class="protein-pouch-turn"><svg class="protein-face protein-front" viewBox="104 282 520 720" role="img" aria-label="Granoly Proteica de 50 g, frente em alta resolução"><image href="proteica-hd.png" width="1536" height="1024"/></svg><svg class="protein-face protein-back" viewBox="470 48 385 590" role="img" aria-label="Verso conceitual da Granoly Proteica"><defs><clipPath id="protein-back-small"><path d="M 483 65 Q 493 54 511 54 L 818 55 Q 845 56 848 77 L 839 207 L 822 510 L 819 585 Q 817 599 798 608 Q 737 636 655 632 Q 558 628 504 603 Q 491 597 491 578 L 490 409 L 476 119 Q 475 78 483 65 Z"/></clipPath></defs><image href="granoly-proteica.webp" width="900" height="672" clip-path="url(#protein-back-small)"/></svg></div><span>50 g</span></div><div class="protein-pouch protein-large"><div class="protein-pouch-turn"><svg class="protein-face protein-front" viewBox="720 20 710 990" role="img" aria-label="Granoly Proteica de 200 g, frente em alta resolução"><image href="proteica-hd.png" width="1536" height="1024"/></svg><svg class="protein-face protein-back" viewBox="470 48 385 590" role="img" aria-label="Verso conceitual da Granoly Proteica"><defs><clipPath id="protein-back-large"><path d="M 483 65 Q 493 54 511 54 L 818 55 Q 845 56 848 77 L 839 207 L 822 510 L 819 585 Q 817 599 798 608 Q 737 636 655 632 Q 558 628 504 603 Q 491 597 491 578 L 490 409 L 476 119 Q 475 78 483 65 Z"/></clipPath></defs><image href="granoly-proteica.webp" width="900" height="672" clip-path="url(#protein-back-large)"/></svg></div><span>200 g</span></div></div><button type="button" class="button protein-flip" id="protein-flip" aria-pressed="false">Virar frente / verso ↻</button>
+      <div class="launch-edition" aria-hidden="true"><span>LEFIORA</span><span>PROTEICA • TRADICIONAL</span></div>
+      <figcaption>*Mockup conceitual. Composição e teor de proteína sujeitos à validação técnica.</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+
+
+
+
+<section id="instagram" class="split social light chapter"><div><p class="eyebrow">PRESENÇA DIGITAL</p><h2>Granoly no Instagram</h2><p>Sabores, dicas de consumo e pontos de venda em um só perfil.</p><a class="button" href="https://www.instagram.com/granolylefiora/" target="_blank" rel="noopener noreferrer">@granolylefiora</a></div><figure><img src="instagram-perfil-granoly.png" width="1656" height="2048" alt="Perfil @granolylefiora com monograma dourado, seis destaques e seis peças da campanha." loading="lazy"></figure></section>
+<section id="crocancia" class="pour-story chapter" aria-labelledby="pour-preview-title">
+  <div class="pour-scene">
+    <video id="pour-video" muted loop playsinline preload="none" poster="granola-video-capa.webp" aria-label="Filmagem ilustrativa de granola caindo na tigela">
+      <source src="granoly-queda-continua.mp4" type="video/mp4">
+    </video>
+    <img class="pour-cover" src="granola-video-capa.webp" width="1280" height="720" alt="Embalagem Granoly Tradicional em pé." loading="lazy">
+    <div class="pour-overlay">
+      <h2 id="pour-preview-title">Granola de perto</h2>
+      <button id="video-toggle" class="button" type="button" aria-controls="pour-video">Reproduzir vídeo</button>
+    </div>
+  </div>
+</section>
+<section id="audiovisual" class="chapter granoly-studio" aria-labelledby="av-title">
+  <header class="studio-head">
+    <p class="eyebrow">FILME E JINGLE</p>
+    <h2 id="av-title">Campanha <em>Granoly.</em></h2>
+  </header>
+  <div class="studio-grid">
+    <article class="studio-film">
+      <div class="studio-label"><span>FILME DA CAMPANHA</span><span>01:06</span></div>
+      <div class="film-stage">
+        <div class="film-ambient" aria-hidden="true"></div>
+        <div class="film-frame">
+          <video id="granoly-film" controls playsinline preload="metadata" poster="filme-granoly-capa.jpg" aria-label="Filme da campanha Granoly"><source src="filme-granoly.mp4" type="video/mp4"></video>
+          <button id="film-start" class="film-start" type="button" aria-label="Assistir ao filme"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l12-7z"/></svg></span><b>Assistir ao filme</b></button>
+        </div>
+      </div>
+
+    </article>
+    <article class="studio-music">
+      <div class="studio-label"><span>JINGLE ORIGINAL</span><span>00:46</span></div>
+      <div class="record-stage">
+        <div class="record-glow"></div>
+        <div class="record-sleeve record-cover"><div class="cover-type"><small>LEFIORA</small><b>Granoly</b><span>JINGLE ORIGINAL</span></div><div class="cover-packs" aria-hidden="true"><img src="pouch-cacau.webp" alt=""><img src="pouch-tradicional.webp" alt=""><img src="pouch-salgada.webp" alt=""></div><span class="cover-edition">2026</span></div>
+        <div class="studio-record" aria-hidden="true"><span class="record-label">G<small>GRANOLY</small></span></div>
+      </div>
+      <div class="music-title"><div><h3>Jingle Granoly</h3><p>Jingle da campanha</p></div><button id="jingle-play" class="studio-play" type="button" aria-label="Reproduzir jingle" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="play-shape" d="M8 5v14l12-7z"/><path class="pause-shape" d="M7 5h4v14H7zM15 5h4v14h-4z"/></svg><span id="jingle-button-label">Ouvir jingle</span></button></div>
+      <div class="waveform-wrap">
+        <div class="waveform-bars" aria-hidden="true"><i style="--h:8%"></i><i style="--h:8%"></i><i style="--h:9%"></i><i style="--h:9%"></i><i style="--h:57%"></i><i style="--h:92%"></i><i style="--h:70%"></i><i style="--h:89%"></i><i style="--h:84%"></i><i style="--h:56%"></i><i style="--h:58%"></i><i style="--h:62%"></i><i style="--h:55%"></i><i style="--h:79%"></i><i style="--h:71%"></i><i style="--h:63%"></i><i style="--h:79%"></i><i style="--h:54%"></i><i style="--h:81%"></i><i style="--h:78%"></i><i style="--h:56%"></i><i style="--h:62%"></i><i style="--h:92%"></i><i style="--h:76%"></i><i style="--h:72%"></i><i style="--h:79%"></i><i style="--h:89%"></i><i style="--h:80%"></i><i style="--h:55%"></i><i style="--h:60%"></i><i style="--h:64%"></i><i style="--h:60%"></i><i style="--h:72%"></i><i style="--h:59%"></i><i style="--h:65%"></i><i style="--h:79%"></i><i style="--h:82%"></i><i style="--h:67%"></i><i style="--h:67%"></i><i style="--h:64%"></i><i style="--h:85%"></i><i style="--h:76%"></i><i style="--h:56%"></i><i style="--h:74%"></i><i style="--h:100%"></i><i style="--h:83%"></i><i style="--h:75%"></i><i style="--h:82%"></i><i style="--h:61%"></i><i style="--h:74%"></i><i style="--h:57%"></i><i style="--h:69%"></i><i style="--h:66%"></i><i style="--h:52%"></i><i style="--h:53%"></i><i style="--h:65%"></i><i style="--h:61%"></i><i style="--h:71%"></i><i style="--h:83%"></i><i style="--h:67%"></i><i style="--h:85%"></i><i style="--h:57%"></i><i style="--h:75%"></i><i style="--h:82%"></i><i style="--h:66%"></i><i style="--h:64%"></i><i style="--h:73%"></i><i style="--h:69%"></i><i style="--h:65%"></i><i style="--h:52%"></i><i style="--h:53%"></i><i style="--h:61%"></i><i style="--h:69%"></i><i style="--h:43%"></i><i style="--h:23%"></i><i style="--h:25%"></i></div>
+        <input id="jingle-seek" type="range" min="0" max="46.324" value="0" step=".05" aria-label="Posição do jingle">
+      </div>
+      <div class="music-times"><span id="jingle-time">0:00</span><span id="jingle-length">0:46</span></div>
+      <audio id="granoly-jingle" controls preload="metadata" aria-label="Jingle da Granoly"><source src="jingle-granoly.m4a" type="audio/mp4"></audio>
+    </article>
+  </div>
+</section>
+<section id="fotografia" class="chapter real-photos light"><p class="eyebrow">FOTOGRAFIA AUTORAL · 28/11/2026</p><h2>Fotografia da campanha</h2><p>Registros originais do dia da gravação.</p><div class="real-gallery">
+    <figure><img src="foto-granoly-tradicional-formatos.jpg" width="1536" height="2048" alt="Granoly Tradicional · 50 g e 200 g" loading="lazy" decoding="async"><figcaption>Tradicional · 50 g e 200 g</figcaption></figure>
+    <figure><img src="foto-granoly-cacau.jpg" width="1638" height="2048" alt="Granoly Cacau · 200 g" loading="lazy" decoding="async"><figcaption>Cacau · 200 g</figcaption></figure>
+    <figure><img src="foto-granoly-salgada-formatos.jpg" width="1536" height="2048" alt="Granoly Salgada · 50 g e 200 g" loading="lazy" decoding="async"><figcaption>Salgada · 50 g e 200 g</figcaption></figure>
+    <figure><img src="foto-granoly-salgada-composicao.jpg" width="1638" height="2047" alt="Granoly Salgada · composição de produto" loading="lazy" decoding="async"><figcaption>Salgada · composição de produto</figcaption></figure>
+    <figure><img src="foto-granoly-salgada.jpg" width="1536" height="2048" alt="Granoly Salgada · 200 g" loading="lazy" decoding="async"><figcaption>Salgada · 200 g</figcaption></figure>
+  </div><small>Fotos produzidas pela equipe Granoly.</small></section>
+<section id="precos" class="chapter light compact-competition" aria-labelledby="prices-title">
+  <h2 id="prices-title">Preços propostos ao consumidor</h2>
 <table class="price-table">
-  <caption>Preços propostos ao consumidor</caption>
+  <caption hidden>Preços propostos ao consumidor</caption>
   <thead><tr><th scope="col">Canal de venda</th><th scope="col">50 g</th><th scope="col">200 g</th></tr></thead>
   <tbody>
     <tr><th scope="row">Quiosque Lefiora <small>Venda direta ao consumidor</small></th><td>R$ 9,90</td><td>R$ 36,90</td></tr>
@@ -185,7 +270,7 @@
   </tbody>
 </table>
 <p class="pricing-note">Preços propostos pela equipe. As condições de revenda dependem da negociação com os parceiros e da validação dos custos.</p>
-<p>50 g para experimentar; 200 g para ter em casa.</p><p class="secondary">Novo rótulo com ingredientes, tabela nutricional e peso.</p></div><figure><img src="formatos-mockup.webp" width="1448" height="1086" alt="Imagem ilustrativa das embalagens Granoly Tradicional de 50 g e 200 g." loading="lazy"></figure></section>
+</section>
 <section id="concorrencia" class="chapter competitive light compact-competition"><p class="eyebrow">CONCORRÊNCIA E PREÇO · NOVEMBRO DE 2026</p><h2>Granoly e a concorrência</h2><p class="compact-competition-sub">Referência de preço por 200 g</p>
 <div class="compact-competition-grid"><article class="comp-feature"><p>Granoly · Lefiora</p><strong>R$ 39,00</strong><span>Castanhas e sementes, produção local</span></article><div class="comp-market"><div><span>Low Carb Nuts</span><strong>R$ 44,90–71,25</strong></div><div><span>Sem glúten / zero industrial</span><strong>R$ 21,50–32,60</strong></div><div><span>Empórios a granel</span><strong>Variável por peso</strong></div></div></div>
 <p class="compact-advantage"><strong>Produção local, castanhas e sementes e três sabores, incluindo o salgado.</strong> A R$ 39,00, custa R$ 5,90 menos que o menor preço Low Carb Nuts e mais que as opções industriais (R$ 21,50–32,60).</p>
@@ -236,65 +321,16 @@
   <small>Pesquisa de campo realizada por Ana Clara Barbosa, integrante da equipe. As visitas ajudaram a identificar possíveis pontos de venda.</small>
 </section>
 <section id="comercial" class="chapter commercial-strategy compact-strategy" aria-labelledby="commercial-title"><p class="eyebrow">ESTRATÉGIA COMERCIAL · PROPOSTA</p><h2 id="commercial-title">Canais de venda</h2><div class="channel-grid"><article><span>4</span><h3>Mercados e lojas naturais</h3><p>Priorizar os estabelecimentos abertos à negociação.</p></article><article><span>3</span><h3>Academias</h3><p>Degustação com lojas parceiras.</p></article><article><span class="channel-event">Eventos</span><h3>Corrida da Granoly</h3><p>Degustação e venda no estande de lançamento.</p></article></div><p class="commercial-note"><strong>Indicadores:</strong> degustações, vendas, recompra e custos.</p><small>Canais propostos; parcerias não confirmadas.</small></section>
-<section id="instagram" class="split social light chapter"><div><p class="eyebrow">PRESENÇA DIGITAL</p><h2>Granoly no Instagram</h2><p>Sabores, dicas de consumo e pontos de venda em um só perfil.</p><a class="button" href="https://www.instagram.com/granolylefiora/" target="_blank" rel="noopener noreferrer">@granolylefiora</a></div><figure><img src="instagram.png?v=perfil-dourado" width="1355" height="1160" alt="Perfil da Granoly com monograma G dourado, seis destaques e três peças de campanha." loading="lazy"></figure></section>
 <section id="campanha" class="chapter race-campaign"><p class="eyebrow">CAMPANHA PRINCIPAL DE LANÇAMENTO</p><h2>Corrida da Granoly</h2><p class="race-lead">Corrida solidária com lançamento da Granoly Proteica para o público fitness.</p><div class="race-metrics"><article><strong>700</strong><span>participantes previstos</span></article><article><strong>R$ 120</strong><span>taxa de inscrição por pessoa</span></article><article><strong>R$ 84 mil</strong><span>receita bruta potencial de inscrições*</span></article></div><div class="race-details"><article><h3>Estande Granoly</h3><p>Degustação e venda durante o evento.</p></article><article><h3>Solidariedade e comunidade</h3><p>Arrecadação proposta de alimentos não perecíveis.</p></article></div><section class="kit-vitrine" aria-labelledby="kit-title"><header class="kit-header"><div><p class="eyebrow">CORRIDA SOLIDÁRIA GRANOLY</p><h3 id="kit-title">Kit do participante</h3></div><div class="kit-choices" role="group" aria-label="Escolha a cor da camiseta"><button type="button" data-kit-color="verde" aria-pressed="true"><i aria-hidden="true"></i>Verde</button><button type="button" data-kit-color="creme" aria-pressed="false"><i aria-hidden="true"></i>Creme</button></div></header><figure class="kit-mockup"><img id="kit-photo" src="kit-granoly-verde.webp" width="1536" height="1024" alt="Mockup do kit da Corrida Granoly: uma camiseta verde, medalha de participação, número de peito, quatro granolas e duas águas minerais." loading="lazy"><figcaption>Uma camiseta por participante · opções verde e creme</figcaption></figure><div class="kit-inventory" aria-label="Itens incluídos no kit"><span><b>1</b> camiseta</span><span><b>1</b> medalha</span><span><b>1</b> número de peito</span><span><b>4</b> granolas</span><span><b>2</b> águas minerais</span></div></section><small>*Simulação de 700 inscrições pagas. Receita bruta, não lucro; custos e demais receitas ainda não definidos.</small></section>
-<section id="lancamento" class="protein-launch chapter" aria-labelledby="launch-title">
-  <div class="launch-layout">
-    <header class="launch-copy">
-      <p class="eyebrow launch-kicker"><span></span> LANÇAMENTO NA CORRIDA</p>
-      <h2 id="launch-title">Granoly<br><em>Proteica.</em></h2>
-      <p class="launch-subtitle">Nova linha para o público fitness</p>
-      <p class="launch-description">Sabor tradicional com proteína de ervilha.</p>
-      <div class="launch-facts"><div><strong>24<span> g</span></strong><small>de proteína em 100 g*</small></div><div><strong>50 <span>e</span> 200<span> g</span></strong><small>dois formatos</small></div></div>
-    </header>
-    <figure class="launch-stage">
-      <div class="launch-products protein-pair"><div class="protein-pouch protein-small"><div class="protein-pouch-turn"><svg class="protein-face protein-front" viewBox="104 282 520 720" role="img" aria-label="Granoly Proteica de 50 g, frente em alta resolução"><image href="proteica-hd.png" width="1536" height="1024"/></svg><svg class="protein-face protein-back" viewBox="470 48 385 590" role="img" aria-label="Verso conceitual da Granoly Proteica"><defs><clipPath id="protein-back-small"><path d="M 483 65 Q 493 54 511 54 L 818 55 Q 845 56 848 77 L 839 207 L 822 510 L 819 585 Q 817 599 798 608 Q 737 636 655 632 Q 558 628 504 603 Q 491 597 491 578 L 490 409 L 476 119 Q 475 78 483 65 Z"/></clipPath></defs><image href="granoly-proteica.webp" width="900" height="672" clip-path="url(#protein-back-small)"/></svg></div><span>50 g</span></div><div class="protein-pouch protein-large"><div class="protein-pouch-turn"><svg class="protein-face protein-front" viewBox="720 20 710 990" role="img" aria-label="Granoly Proteica de 200 g, frente em alta resolução"><image href="proteica-hd.png" width="1536" height="1024"/></svg><svg class="protein-face protein-back" viewBox="470 48 385 590" role="img" aria-label="Verso conceitual da Granoly Proteica"><defs><clipPath id="protein-back-large"><path d="M 483 65 Q 493 54 511 54 L 818 55 Q 845 56 848 77 L 839 207 L 822 510 L 819 585 Q 817 599 798 608 Q 737 636 655 632 Q 558 628 504 603 Q 491 597 491 578 L 490 409 L 476 119 Q 475 78 483 65 Z"/></clipPath></defs><image href="granoly-proteica.webp" width="900" height="672" clip-path="url(#protein-back-large)"/></svg></div><span>200 g</span></div></div><button type="button" class="button protein-flip" id="protein-flip" aria-pressed="false">Virar frente / verso ↻</button>
-      <div class="launch-edition" aria-hidden="true"><span>LEFIORA</span><span>PROTEICA • TRADICIONAL</span></div>
-      <figcaption>*Mockup conceitual. Composição e teor de proteína sujeitos à validação técnica.</figcaption>
-    </figure>
-  </div>
+<section id="proximos-passos" class="project-process chapter" aria-labelledby="next-title">
+  <p class="eyebrow">PRÓXIMOS PASSOS</p>
+  <h2 id="next-title">Próximos passos</h2>
+  <ol class="process-steps">
+    <li><h3>Fechar produto e custos</h3><p>Validar rótulos, formulação da Proteica, custos e condições de revenda.</p></li>
+    <li><h3>Testar o lançamento</h3><p>Planejar a corrida e testar a aceitação com degustação e vendas no estande e quiosque.</p></li>
+    <li><h3>Rodar o piloto de revenda</h3><p>Testar a revenda em Porto Velho e acompanhar vendas, reposição e recompra antes de expandir.</p></li>
+  </ol>
 </section>
-
-
-
-
-
-
-<section id="audiovisual" class="chapter granoly-studio" aria-labelledby="av-title">
-  <header class="studio-head">
-    <p class="eyebrow">FILME E JINGLE</p>
-    <h2 id="av-title">Campanha <em>Granoly.</em></h2>
-  </header>
-  <div class="studio-grid">
-    <article class="studio-music">
-      <div class="studio-label"><span>JINGLE ORIGINAL</span><span>00:46</span></div>
-      <div class="record-stage">
-        <div class="record-glow"></div>
-        <div class="record-sleeve record-cover"><div class="cover-type"><small>LEFIORA</small><b>Granoly</b><span>JINGLE ORIGINAL</span></div><div class="cover-packs" aria-hidden="true"><img src="pouch-cacau.webp" alt=""><img src="pouch-tradicional.webp" alt=""><img src="pouch-salgada.webp" alt=""></div><span class="cover-edition">2026</span></div>
-        <div class="studio-record" aria-hidden="true"><span class="record-label">G<small>GRANOLY</small></span></div>
-      </div>
-      <div class="music-title"><div><h3>Jingle Granoly</h3><p>Jingle da campanha</p></div><button id="jingle-play" class="studio-play" type="button" aria-label="Reproduzir jingle" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="play-shape" d="M8 5v14l12-7z"/><path class="pause-shape" d="M7 5h4v14H7zM15 5h4v14h-4z"/></svg><span id="jingle-button-label">Ouvir jingle</span></button></div>
-      <div class="waveform-wrap">
-        <div class="waveform-bars" aria-hidden="true"><i style="--h:8%"></i><i style="--h:8%"></i><i style="--h:9%"></i><i style="--h:9%"></i><i style="--h:57%"></i><i style="--h:92%"></i><i style="--h:70%"></i><i style="--h:89%"></i><i style="--h:84%"></i><i style="--h:56%"></i><i style="--h:58%"></i><i style="--h:62%"></i><i style="--h:55%"></i><i style="--h:79%"></i><i style="--h:71%"></i><i style="--h:63%"></i><i style="--h:79%"></i><i style="--h:54%"></i><i style="--h:81%"></i><i style="--h:78%"></i><i style="--h:56%"></i><i style="--h:62%"></i><i style="--h:92%"></i><i style="--h:76%"></i><i style="--h:72%"></i><i style="--h:79%"></i><i style="--h:89%"></i><i style="--h:80%"></i><i style="--h:55%"></i><i style="--h:60%"></i><i style="--h:64%"></i><i style="--h:60%"></i><i style="--h:72%"></i><i style="--h:59%"></i><i style="--h:65%"></i><i style="--h:79%"></i><i style="--h:82%"></i><i style="--h:67%"></i><i style="--h:67%"></i><i style="--h:64%"></i><i style="--h:85%"></i><i style="--h:76%"></i><i style="--h:56%"></i><i style="--h:74%"></i><i style="--h:100%"></i><i style="--h:83%"></i><i style="--h:75%"></i><i style="--h:82%"></i><i style="--h:61%"></i><i style="--h:74%"></i><i style="--h:57%"></i><i style="--h:69%"></i><i style="--h:66%"></i><i style="--h:52%"></i><i style="--h:53%"></i><i style="--h:65%"></i><i style="--h:61%"></i><i style="--h:71%"></i><i style="--h:83%"></i><i style="--h:67%"></i><i style="--h:85%"></i><i style="--h:57%"></i><i style="--h:75%"></i><i style="--h:82%"></i><i style="--h:66%"></i><i style="--h:64%"></i><i style="--h:73%"></i><i style="--h:69%"></i><i style="--h:65%"></i><i style="--h:52%"></i><i style="--h:53%"></i><i style="--h:61%"></i><i style="--h:69%"></i><i style="--h:43%"></i><i style="--h:23%"></i><i style="--h:25%"></i></div>
-        <input id="jingle-seek" type="range" min="0" max="46.324" value="0" step=".05" aria-label="Posição do jingle">
-      </div>
-      <div class="music-times"><span id="jingle-time">0:00</span><span id="jingle-length">0:46</span></div>
-      <audio id="granoly-jingle" controls preload="metadata" aria-label="Jingle da Granoly"><source src="jingle-granoly.m4a" type="audio/mp4"></audio>
-    </article>
-    <article class="studio-film">
-      <div class="studio-label"><span>FILME DA CAMPANHA</span><span>01:06</span></div>
-      <div class="film-stage">
-        <div class="film-ambient" aria-hidden="true"></div>
-        <div class="film-frame">
-          <video id="granoly-film" controls playsinline preload="metadata" poster="filme-granoly-capa.jpg" aria-label="Filme da campanha Granoly"><source src="filme-granoly.mp4" type="video/mp4"></video>
-          <button id="film-start" class="film-start" type="button" aria-label="Assistir ao filme"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l12-7z"/></svg></span><b>Assistir ao filme</b></button>
-        </div>
-      </div>
-
-    </article>
-  </div>
-</section>
-<section id="fotografia" class="chapter real-photos light"><p class="eyebrow">FOTOGRAFIA AUTORAL · 28/11/2026</p><h2>Fotografia da campanha</h2><p>Registros originais do dia da gravação.</p><div class="real-gallery"><figure><img src="IMG_2645.jpg" alt="Três sabores · composição de produto" loading="lazy" decoding="async"><figcaption>Três sabores · composição de produto</figcaption></figure><figure><img src="IMG_2688.jpg" alt="Linha Granoly · ingredientes e ambientação" loading="lazy" decoding="async"><figcaption>Linha Granoly · ingredientes e ambientação</figcaption></figure><figure><img src="IMG_2817.jpg" alt="Tradicional · foco na embalagem" loading="lazy" decoding="async"><figcaption>Tradicional · foco na embalagem</figcaption></figure><figure><img src="IMG_2834.jpg" alt="Cacau · contraste e iluminação" loading="lazy" decoding="async"><figcaption>Cacau · contraste e iluminação</figcaption></figure></div><small>Fotos produzidas pela equipe Granoly.</small></section>
 <section id="equipe" class="team chapter" aria-labelledby="team-title">
   <p class="eyebrow">EQUIPE DO PROJETO</p>
   <h2 id="team-title" data-rise><span class="rise-line">Nossa equipe</span></h2>
@@ -306,15 +342,6 @@
     <article class="team-card"><div class="team-portrait-frame"><img class="team-portrait" src="nairilene-araujo.webp" alt="" loading="lazy"></div><h3>Nairilene Araújo</h3><p>Fotógrafa e videomaker</p></article>
     <article class="team-card"><div class="team-portrait-frame"><img class="team-portrait" src="joao-victor.webp" alt="" loading="lazy"></div><h3>João Braga</h3><p>Coleta de dados e pesquisa de campo</p></article>
   </div>
-</section>
-<section id="proximos-passos" class="project-process chapter" aria-labelledby="next-title">
-  <p class="eyebrow">PRÓXIMOS PASSOS</p>
-  <h2 id="next-title">Próximos passos</h2>
-  <ol class="process-steps">
-    <li><h3>Fechar produto e custos</h3><p>Validar rótulos, formulação da Proteica, custos e condições de revenda.</p></li>
-    <li><h3>Testar o lançamento</h3><p>Planejar a corrida e testar a aceitação com degustação e vendas no estande e quiosque.</p></li>
-    <li><h3>Rodar o piloto de revenda</h3><p>Testar a revenda em Porto Velho e acompanhar vendas, reposição e recompra antes de expandir.</p></li>
-  </ol>
 </section>
 <section class="closing chapter" id="final" aria-labelledby="closing-title">
   <div>
